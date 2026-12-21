@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: jaffleshop
+    database: raw
+    schema: jaffleshop
+
+    tables:
+      - name: customers
+      - name: orders
+      
